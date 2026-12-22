@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived & Deprecated:** This repository is archived and no longer maintained. It is superseded by the [`ast-grep` CLI](https://ast-grep.github.io/) and agent skills.
+
 # ast-grep MCP
 
 `ast-grep-mcp` is a local stdio [Model Context Protocol](https://modelcontextprotocol.io/) server that gives agents access to the real [`ast-grep`](https://ast-grep.github.io/) CLI for structural search, scan, rule testing, and explicitly gated rewrites.
